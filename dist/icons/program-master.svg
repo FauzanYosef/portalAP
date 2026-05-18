@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Master program icon</title>
+  <rect x="6" y="8" width="52" height="48" rx="18" fill="#FFFDF7"/>
+  <rect x="6" y="8" width="52" height="48" rx="18" stroke="#B68D40" stroke-width="2"/>
+  <path d="M20 42V22C20 19.8 21.8 18 24 18H43C44.7 18 46 19.3 46 21V45C46 46.7 44.7 48 43 48H24C21.8 48 20 46.2 20 44V42Z" fill="#F7F3E9"/>
+  <path d="M25 24H40M25 31H39M25 38H34" stroke="#8C6A2F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M42 18V48" stroke="#D4A373" stroke-width="3" stroke-linecap="round"/>
+</svg>

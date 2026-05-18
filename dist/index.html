@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Official gateway landing page for Public Administration, connecting Bachelor, Master, and Doctoral study programs." />
+    <meta name="keywords" content="Public Administration, Administrasi Publik, Bachelor Public Administration, Master Public Administration, Doctoral Public Administration, governance, university" />
+    <meta name="author" content="Public Administration" />
+    <meta name="theme-color" content="#B68D40" />
+    <meta property="og:title" content="Public Administration" />
+    <meta property="og:description" content="Building Future Public Leaders Through Innovation, Governance, and Academic Excellence." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="img/campus-hero.jpg" />
+    <title>Public Administration | Academic Gateway</title>
+    <link rel="icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="output.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollegeOrUniversity",
+        "name": "Public Administration",
+        "alternateName": "Public Administration",
+        "description": "Academic department gateway connecting S1, S2, and S3 Public Administration study programs.",
+        "department": [
+          { "@type": "EducationalOccupationalProgram", "name": "S1 Public Administration" },
+          { "@type": "EducationalOccupationalProgram", "name": "S2 Public Administration" },
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-md focus:bg-white focus:px-4 focus:py-3 focus:text-sm focus:font-semibold focus:text-ink focus:shadow-soft">Skip to content</a>
+
+    <!-- Sticky navigation -->
+    <header data-navbar class="fixed inset-x-0 top-0 z-50 transition-all duration-300">
+      <nav class="container flex items-center justify-between py-4" aria-label="Primary navigation">
+        <a href="#home" class="flex items-center gap-3" aria-label="Department of Public Administration home">
+          <img src="icons/logo.svg" width="52" height="52" alt="Public Administration Department logo" class="h-14 w-10 rounded-lg shadow-soft" />
+          <span class="leading-tight">
+            <span data-brand-text class="block text-sm font-bold text-white transition-colors duration-300 sm:text-base">Public Administration</span>
+            <span data-brand-subtitle class="block text-xs font-medium text-white/70 transition-colors duration-300">Academic Gateway</span>
+          </span>
+        </a>
+
+        <div class="hidden items-center gap-8 lg:flex">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#programs" class="nav-link">Programs</a>
+        </div>
+
+        <!-- <div class="hidden items-center gap-3 lg:flex">
+          <a href="#programs" class="btn-primary py-2.5">
+            <span>Program Websites</span>
+            <svg class="ml-2 h-4 w-4" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M7 4L13 10L7 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div> -->
+
+        <button data-menu-toggle class="fixed right-4 top-4 z-[60] inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/30 bg-graphite/35 text-white shadow-soft backdrop-blur transition hover:bg-graphite/50 lg:static lg:hidden" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <svg data-menu-icon="open" class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <svg data-menu-icon="close" class="hidden h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </nav>
+
+      <div data-mobile-menu class="container hidden pb-4 lg:hidden">
+        <div class="glass-panel rounded-lg bg-graphite/90 p-4">
+          <div class="grid gap-2">
+            <a href="#home" class="rounded-md px-3 py-3 text-sm font-semibold text-white hover:bg-white/10">Home</a>
+            <!-- <a href="#about" class="rounded-md px-3 py-3 text-sm font-semibold text-white hover:bg-white/10">About</a> -->
+            <a href="#programs" class="rounded-md px-3 py-3 text-sm font-semibold text-white hover:bg-white/10">Programs</a>
+            <!-- <a href="#news" class="rounded-md px-3 py-3 text-sm font-semibold text-white hover:bg-white/10">News</a> -->
+            <!-- <a href="#contact" class="rounded-md px-3 py-3 text-sm font-semibold text-white hover:bg-white/10">Contact</a> -->
+            <!-- <a href="#programs" class="btn-primary mt-2">Program Websites</a> -->
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero section -->
+      <section id="home" class="relative min-h-[92svh] overflow-hidden bg-graphite">
+        <img src="img/campus-hero.jpg" alt="Students walking through a modern university campus" width="1536" height="864" class="absolute inset-0 h-full w-full object-cover" fetchpriority="high" decoding="async" />
+        <div class="absolute inset-0 bg-hero-vignette"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-graphite/70 via-transparent to-graphite/20"></div>
+        <div class="absolute left-[-10%] top-[18%] h-44 w-[70%] -rotate-12 bg-accent/20 blur-3xl"></div>
+        <div class="absolute bottom-[-8%] right-[-15%] h-52 w-[80%] rotate-6 bg-primary/20 blur-3xl"></div>
+
+        <div class="container relative z-10 flex min-h-[92svh] items-center pb-20 pt-28">
+          <div class="max-w-4xl text-white">
+            <p class="mb-5 inline-flex rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold uppercase text-white/90 backdrop-blur">Academic Gateway for S1 & S2</p>
+            <h1 class="max-w-4xl break-words text-[2.2rem] font-extrabold leading-[1.02] text-white xs:text-[2.65rem] sm:text-4xl md:text-5xl lg:text-6xl xl:text-hero">
+              <span class="block">Portal Academic</span>
+              <span class="block">of Public</span>
+              <span class="block">Administration</span>
+            </h1>
+            <p class="mt-6 max-w-[34ch] text-base leading-8 text-white/80 sm:max-w-2xl sm:text-lg">Building Future Public Leaders Through Innovation, Governance, and Academic Excellence</p>
+            <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+              <a href="#programs" class="btn-primary">
+                <span>Explore Programs</span>
+                <svg class="ml-2 h-4 w-4" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M4 10H16M11 5L16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a href="https://pmb.uinsgd.ac.id/" class="btn-secondary">
+                <span>Admission Information</span>
+                <svg class="ml-2 h-4 w-4" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Program gateway quick links -->
+      <section aria-label="Program gateway highlights" class="relative z-20 -mt-12 pb-8">
+        <div class="container">
+          <div class="grid gap-4 md:grid-cols-3">
+            <a href="ap.uinsgd.ac.id" class="glass-panel group rounded-lg p-5 transition duration-300 hover:-translate-y-1 hover:shadow-premium">
+              <span class="text-xs font-semibold uppercase text-secondary">Bachelor Gateway</span>
+              <span class="mt-2 flex items-center justify-between text-lg font-bold text-ink">S1 Public Administration <span class="text-primary transition group-hover:translate-x-1">&rarr;</span></span>
+            </a>
+            <a href="ap.uinsgd.ac.id/s2/" class="glass-panel group rounded-lg p-5 transition duration-300 hover:-translate-y-1 hover:shadow-premium">
+              <span class="text-xs font-semibold uppercase text-secondary">Master Gateway</span>
+              <span class="mt-2 flex items-center justify-between text-lg font-bold text-ink">S2 Public Administration <span class="text-primary transition group-hover:translate-x-1">&rarr;</span></span>
+            </a>
+            <!-- <a href="/s3/" class="glass-panel group rounded-lg p-5 transition duration-300 hover:-translate-y-1 hover:shadow-premium">
+              <span class="text-xs font-semibold uppercase text-secondary">Doctoral Gateway</span>
+              <span class="mt-2 flex items-center justify-between text-lg font-bold text-ink">S3 Public Administration <span class="text-primary transition group-hover:translate-x-1">&rarr;</span></span>
+            </a> -->
+          </div>
+        </div>
+      </section>
+
+      <!-- About department -->
+      <!-- <section id="about" class="section-padding ambient-field">
+        <div class="container">
+          <div class="grid items-center gap-12 lg:grid-cols-[1.02fr_0.98fr]">
+            <div class="reveal">
+              <span class="eyebrow">About the Department</span>
+              <h2 class="mt-5 text-3xl font-extrabold leading-tight gradient-title text-balance sm:text-4xl lg:text-5xl">Academic excellence for responsive public governance.</h2>
+              <p class="mt-6 text-base leading-8 text-muted">The Department of Public Administration is a central academic home for future public leaders, policy innovators, researchers, and practitioners. The department connects undergraduate, master, and doctoral pathways through a shared commitment to ethical governance, evidence-based policy, and public service impact.</p>
+              <p class="mt-4 text-base leading-8 text-muted">Our learning ecosystem blends classroom excellence, applied research, community engagement, and cross-sector collaboration so students can understand public problems deeply and design practical solutions with integrity.</p>
+
+              <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                <div class="glass-panel rounded-lg p-5">
+                  <h3 class="text-lg font-bold text-ink">Vision</h3>
+                  <p class="mt-3 text-sm leading-7 text-muted">To become a leading academic center in public governance, policy innovation, and public sector leadership.</p>
+                </div>
+                <div class="glass-panel rounded-lg p-5">
+                  <h3 class="text-lg font-bold text-ink">Mission</h3>
+                  <p class="mt-3 text-sm leading-7 text-muted">To deliver rigorous education, impactful research, and service that strengthens democratic and accountable institutions.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="reveal relative">
+              <div class="glass-panel rounded-lg p-3">
+                <img src="img/campus-hero.jpg" alt="Modern academic campus environment" width="900" height="640" class="h-[520px] w-full rounded-md object-cover" loading="lazy" decoding="async" />
+              </div>
+              <div class="glass-panel absolute -bottom-8 left-6 right-6 rounded-lg p-5 md:left-auto md:right-8 md:w-72">
+                <p class="text-sm font-semibold text-secondary">Governance Focus</p>
+                <p class="mt-2 text-2xl font-extrabold text-ink">Policy, service, ethics, and innovation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <!-- Study programs -->
+      <section id="programs" class="section-padding bg-background">
+        <div class="container">
+          <div class="mx-auto max-w-3xl text-center reveal">
+            <span class="eyebrow">Study Programs</span>
+            <h2 class="mt-5 text-3xl font-extrabold leading-tight gradient-title text-balance sm:text-4xl lg:text-5xl">Choose your academic pathway in Public Administration.</h2>
+            <p class="mt-5 text-base leading-8 text-muted">A unified gateway for three connected study programs, each designed for a distinct stage of academic and professional growth.</p>
+          </div>
+
+          <div class="mt-12 grid gap-6 md:grid-cols-2">
+            <article class="program-card reveal">
+              <div class="flex items-start justify-between gap-4">
+                <img src="icons/program-bachelor.svg" width="64" height="64" alt="" class="h-16 w-16" loading="lazy" />
+                <span class="rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-secondary">S1</span>
+              </div>
+              <h3 class="mt-8 text-2xl font-extrabold text-ink">S1 Public Administration</h3>
+              <p class="mt-4 text-sm leading-7 text-muted">Foundational undergraduate learning for students preparing to serve in public institutions, civic organizations, policy teams, and social innovation roles.</p>
+              <p class="mt-5 text-sm font-semibold text-secondary">Academic focus: governance fundamentals, public policy, service management, and civic leadership.</p>
+              <a href="https://ap.uinsgd.ac.id/s1/" class="btn-ghost mt-8 w-full">
+                <span>Visit S1 Website</span>
+                <svg class="ml-2 h-4 w-4" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M4 10H16M11 5L16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </article>
+
+            <article class="program-card reveal">
+              <div class="flex items-start justify-between gap-4">
+                <img src="icons/program-master.svg" width="64" height="64" alt="" class="h-16 w-16" loading="lazy" />
+                <span class="rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-secondary">S2</span>
+              </div>
+              <h3 class="mt-8 text-2xl font-extrabold text-ink">S2 Public Administration</h3>
+              <p class="mt-4 text-sm leading-7 text-muted">Advanced graduate education for professionals and scholars who want to lead public sector transformation and evidence-based policy development.</p>
+              <p class="mt-5 text-sm font-semibold text-secondary">Academic focus: strategic governance, policy analysis, institutional reform, and public leadership.</p>
+              <a href="/s2/" class="btn-ghost mt-8 w-full">
+                <span>Visit S2 Website</span>
+                <svg class="ml-2 h-4 w-4" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M4 10H16M11 5L16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-graphite py-12 text-white">
+      <div class="container">
+        <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.2fr_0.8fr_0.8fr_0.8fr]">
+          <div>
+            <div class="flex items-center gap-3">
+              <img src="icons/logo-mark.svg" width="48" height="48" alt="" class="h-12 w-12 rounded-lg" loading="lazy" />
+              <div>
+                <p class="font-bold">Administrasi Publik</p>
+                <p class="text-sm text-white/60">Department Gateway</p>
+              </div>
+            </div>
+            <p class="mt-5 max-w-md text-sm leading-7 text-white/70">A central academic portal connecting Bachelor, Master Public Administration study programs.</p>
+          </div>
+
+          <div>
+            <h2 class="text-sm font-bold uppercase text-white">Quick Links</h2>
+            <div class="mt-4 grid gap-3 text-sm text-white/60">
+              <a href="#about" class="hover:text-accent">About</a>
+              <a href="#programs" class="hover:text-accent">Programs</a>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="text-sm font-bold uppercase text-white">Program Links</h2>
+            <div class="mt-4 grid gap-3 text-sm text-white/60">
+              <a href="https://ap.uinsgd.ac.id/s1/" class="hover:text-accent">S1 Public Administration</a>
+              <a href="https://ap.uinsgd.ac.id/s2/" class="hover:text-accent">S2 Public Administration</a>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="text-sm font-bold uppercase text-white">Office</h2>
+            <div class="mt-4 grid gap-3 text-sm text-white/60">
+              <p>Faculty of Social and Political Sciences</p>
+              <p>UIN Sunan Gunung Djati Bandung</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 border-t border-white/10 pt-6 text-sm text-white/60">
+          <p>Copyright <span data-year>2026</span> Lab Humas FISIP UIN Sunan Gunung Djati Bandung. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

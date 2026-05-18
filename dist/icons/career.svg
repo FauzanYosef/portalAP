@@ -1,0 +1,6 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Career opportunities icon</title>
+  <rect x="8" y="15" width="32" height="25" rx="7" fill="#F7F3E9" stroke="#B68D40" stroke-width="2.5"/>
+  <path d="M18 15V12C18 9.8 19.8 8 22 8H26C28.2 8 30 9.8 30 12V15" stroke="#8C6A2F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M8 25H40M21 25V29H27V25" stroke="#8C6A2F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

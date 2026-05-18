@@ -1,0 +1,25 @@
+{
+  "name": "administrasi-publik-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern premium landing page gateway for the Public Administration Department.",
+  "scripts": {
+    "sync": "mkdir -p dist && cp src/js/main.js dist/app.js && cp -R public/* dist/",
+    "dev": "mkdir -p dist && cp src/js/main.js dist/app.js && cp -R public/* dist/ && tailwindcss -i ./src/css/input.css -o ./dist/output.css --watch",
+    "build": "mkdir -p dist && cp src/js/main.js dist/app.js && cp -R public/* dist/ && tailwindcss -i ./src/css/input.css -o ./dist/output.css --minify"
+  },
+  "keywords": [
+    "public-administration",
+    "academic",
+    "tailwindcss",
+    "landing-page"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.15",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17"
+  }
+}

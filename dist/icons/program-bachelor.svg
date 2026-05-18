@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Bachelor program icon</title>
+  <rect x="6" y="8" width="52" height="48" rx="18" fill="#FFFDF7"/>
+  <rect x="6" y="8" width="52" height="48" rx="18" stroke="#B68D40" stroke-width="2"/>
+  <path d="M18 24L32 17L46 24L32 31L18 24Z" fill="#D4A373"/>
+  <path d="M23 29V39C25.8 42.2 28.8 43.8 32 43.8C35.2 43.8 38.2 42.2 41 39V29" stroke="#8C6A2F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 25V36" stroke="#8C6A2F" stroke-width="3" stroke-linecap="round"/>
+</svg>
